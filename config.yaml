@@ -1,0 +1,19 @@
+project:
+  name: beyond-the-bloom
+  seed: 42
+
+paths:
+  data_dir: data
+  raw_dir: data/01_raw
+  intermediate_dir: data/02_intermediate
+  processed_dir: data/03_processed
+  results_dir: data/04_results
+  models_dir: models
+  mlruns_dir: mlruns
+
+sources:
+  sentinel2: "gs://gcp-public-data-sentinel-2"
+  srtm: "https://srtm.csi.cgiar.org"
+  chirps: "https://data.chc.ucsb.edu/products/CHIRPS-2.0/"
+
+

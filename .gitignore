@@ -1,0 +1,45 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.env/
+.venv/
+venv/
+env/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# VSCode / editors
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# DVC
+.dvc/tmp/
+.dvc/cache/
+
+# Data and models (kept via DVC or generated)
+data/**
+!data/01_raw/.gitkeep
+!data/02_intermediate/.gitkeep
+!data/03_processed/.gitkeep
+!data/04_results/.gitkeep
+
+models/**
+!models/.gitkeep
+
+# MLflow local runs
+mlruns/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+

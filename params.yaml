@@ -1,0 +1,20 @@
+training:
+  learning_rate: 0.0001
+  batch_size: 32
+  epochs: 20
+  optimizer: "RMSprop"
+  loss: "binary_crossentropy"
+  validation_split: 0.2
+  metrics: ["accuracy"]
+
+data:
+  image_size: [136, 136]
+  patch_size: 136
+  channels: 3
+  augment: false
+
+tags:
+  dataset_version: "v0"
+  model_arch: "vgg16-like"
+
+

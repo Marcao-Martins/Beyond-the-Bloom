@@ -1,0 +1,37 @@
+stages:
+  ingest:
+    cmd: python -c "print('Ingest stage placeholder')"
+    deps:
+      - src/data_ingestion/sentinel2_downloader.py
+      - src/data_ingestion/environmental_data.py
+    outs:
+      - data/01_raw
+
+  preprocess:
+    cmd: python -c "print('Preprocess stage placeholder')"
+    deps:
+      - src/feature_engineering/image_preprocessor.py
+      - data/01_raw
+    outs:
+      - data/02_intermediate
+
+  features:
+    cmd: python -c "print('Features stage placeholder')"
+    deps:
+      - src/feature_engineering/create_training_sample.py
+      - data/02_intermediate
+    outs:
+      - data/03_processed
+
+  train:
+    cmd: python -m src.model_training.train
+    deps:
+      - src/model_training/train.py
+      - src/model_training/model_architecture.py
+      - data/03_processed
+      - params.yaml
+      - config.yaml
+    outs:
+      - models
+
+
